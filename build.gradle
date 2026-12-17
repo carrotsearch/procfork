@@ -170,7 +170,7 @@ configure(project) {
           licenses {
             license {
               name = 'BSD License'
-              url = 'https://github.com/carrotsearch/procfork/blob/master/LICENSE.txt'
+              url = 'https://github.com/carrotsearch/procfork/blob/main/LICENSE.txt'
             }
           }
           organization {
